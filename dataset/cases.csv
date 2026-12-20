@@ -1,0 +1,9 @@
+case_id,case_number,title,case_type,priority,status,description,opened_at,created_by
+1,EC-2026-001,Unauthorized financial access,Financial Fraud,Critical,Investigating,Synthetic training investigation for unauthorized financial access.,2026-11-25 08:00:00,1
+2,EC-2026-002,Corporate email compromise,Data Breach,High,Investigating,Synthetic training investigation for corporate email compromise.,2026-11-26 08:00:00,1
+3,EC-2026-003,Ransomware workstation incident,Malware,Critical,Open,Synthetic training investigation for ransomware workstation incident.,2026-11-27 08:00:00,1
+4,EC-2026-004,Internal document exfiltration,Insider Threat,High,Investigating,Synthetic training investigation for internal document exfiltration.,2026-11-28 08:00:00,1
+5,EC-2026-005,Suspicious mobile application,Mobile Forensics,Medium,Open,Synthetic training investigation for suspicious mobile application.,2026-11-29 08:00:00,1
+6,EC-2026-006,Gateway intrusion investigation,Network Intrusion,High,Investigating,Synthetic training investigation for gateway intrusion investigation.,2026-11-30 08:00:00,1
+7,EC-2026-007,Deleted media recovery,Data Recovery,Low,Closed,Synthetic training investigation for deleted media recovery.,2026-12-01 08:00:00,1
+8,EC-2026-008,Account impersonation incident,Identity Theft,Medium,Closed,Synthetic training investigation for account impersonation incident.,2026-12-02 08:00:00,1

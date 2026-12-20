@@ -1,0 +1,5 @@
+role_id,name,description
+1,Administrator,Administrator access profile
+2,Investigator,Investigator access profile
+3,Evidence Officer,Evidence Officer access profile
+4,Reviewer,Reviewer access profile

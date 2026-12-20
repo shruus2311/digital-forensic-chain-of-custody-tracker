@@ -1,0 +1,30 @@
+name: evidencechain-academic
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: evidencechain
+      POSTGRES_USER: evidencechain
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-evidencechain_demo}
+    volumes:
+      - forensic_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U evidencechain -d evidencechain"]
+      interval: 3s
+      timeout: 4s
+      retries: 25
+    restart: unless-stopped
+  app:
+    build: .
+    environment:
+      DATABASE_URL: postgresql+psycopg://evidencechain:${POSTGRES_PASSWORD:-evidencechain_demo}@db:5432/evidencechain
+      APP_SECRET: ${APP_SECRET:-local-evidencechain-academic-demo-change-for-deployment}
+      SEED_DEMO: "1"
+    ports:
+      - "127.0.0.1:${APP_PORT:-8089}:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+volumes:
+  forensic_data:

@@ -1,0 +1,11 @@
+permission_id,code,description
+1,cases.read,View cases and investigation records
+2,cases.write,Create cases and update case status
+3,assignments.write,Allocate investigators and participants
+4,assignments.request,Submit investigator reassignment requests
+5,assignments.review,Review reassignment requests
+6,evidence.write,Register digital evidence
+7,custody.write,Record custody transfers
+8,integrity.write,Record evidence hash comparisons
+9,admin.users,Manage users and access roles
+10,admin.audit,View administrative activity

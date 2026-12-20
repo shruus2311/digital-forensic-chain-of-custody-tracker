@@ -1,0 +1,15 @@
+history_id,assignment_id,performed_by,action,reason,performed_at
+1,1,1,Assignment created,Initial allocation,2026-11-25 08:00:00
+2,2,1,Assignment created,Initial allocation,2026-11-26 08:00:00
+3,3,1,Assignment created,Initial allocation,2026-11-27 08:00:00
+4,4,1,Assignment created,Initial allocation,2026-11-28 08:00:00
+5,5,1,Assignment created,Initial allocation,2026-11-29 08:00:00
+6,6,1,Assignment created,Initial allocation,2026-11-30 08:00:00
+7,7,1,Assignment created,Initial allocation,2026-12-01 08:00:00
+8,8,1,Assignment created,Initial allocation,2026-12-02 08:00:00
+9,1,2,Reassignment requested,Request #1,2026-12-04 08:00:00
+10,2,2,Reassignment requested,Request #2,2026-12-05 08:00:00
+11,2,6,Reassignment rejected,Training review,2026-12-05 09:00:00
+12,4,2,Reassignment requested,Request #3,2026-12-07 08:00:00
+13,4,6,Reassignment approved,Training review,2026-12-07 09:00:00
+14,9,6,Assignment created,Approved request #3,2026-12-07 09:00:00

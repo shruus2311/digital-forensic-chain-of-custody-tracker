@@ -1,0 +1,4 @@
+request_id,assignment_id,requested_by,reviewed_by,proposed_investigator_id,status,reason,review_comments,created_at,reviewed_at
+1,1,2,,4,Pending,Workload and technical specialization,,2026-12-04 08:00:00,
+2,2,2,6,5,Rejected,Workload and technical specialization,Reviewed in training scenario,2026-12-05 08:00:00,2026-12-05 09:00:00
+3,4,2,6,2,Approved,Workload and technical specialization,Reviewed in training scenario,2026-12-07 08:00:00,2026-12-07 09:00:00
